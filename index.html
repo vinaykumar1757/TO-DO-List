@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <h1>Task Manager</h1>
+        <button id="darkToggle">🌙</button>
+    </header>
+
+    <!-- MAIN MENU -->
+    <div class="card" id="mainMenu">
+        <button class="menuBtn" onclick="showCreateForm()">➕ Create Task</button>
+        <button class="menuBtn" onclick="showActivity()">📋 My Activity</button>
+    </div>
+
+    <!-- CREATE TASK FORM -->
+    <div class="card hidden" id="createForm">
+        <h2>Create Task</h2>
+
+        <label>Task Name</label>
+        <input type="text" id="taskName">
+
+        <label>Description</label>
+        <textarea id="taskDesc"></textarea>
+
+        <label>Due Date</label>
+        <input type="date" id="taskDate">
+
+        <label>Progress (%)</label>
+        <input type="number" min="0" max="100" id="taskProgress">
+
+        <label>Priority</label>
+        <select id="taskPriority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <label>Category (You can create your own)</label>
+        <input type="text" id="taskCategory" placeholder="Eg: Work, Study, Fitness">
+
+        <button class="submitBtn" onclick="saveTask()">Submit</button>
+        <button class="backBtn" onclick="goHome()">Back</button>
+    </div>
+
+    <!-- MY ACTIVITY -->
+    <div class="card hidden" id="activityBox">
+        <h2>My Activity</h2>
+
+        <div class="filters">
+            <select id="filterCategory" onchange="loadActivity()">
+                <option value="all">All Categories</option>
+            </select>
+
+            <select id="filterPriority" onchange="loadActivity()">
+                <option value="all">All Priority</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button class="backBtn" onclick="goHome()">Back</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* GENERAL */
+body {
+    background: #eef2f3;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+#darkToggle {
+    padding: 8px 12px;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* CARD UI */
+.card {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px 30px;  /* Fix right-padding */
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.hidden {
+    display: none;
+}
+
+/* INPUTS */
+input, textarea, select {
+    width: 100%;
+    padding: 12px 15px; /* Better spacing inside */
+    margin: 6px 0 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Prevent form overflow */
+}
+
+/* BUTTONS */
+.menuBtn, .submitBtn, .backBtn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.menuBtn {
+    background: #007bff;
+    color: white;
+}
+
+.menuBtn:hover {
+    background: #0069d9;
+}
+
+.submitBtn {
+    background: #28a745;
+    color: white;
+}
+
+.backBtn {
+    background: #6c757d;
+    color: white;
+}
+
+/* TASK LIST */
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+.taskItem {
+    background: var(--card);
+    padding: 18px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc2;
+}
+
+.dark .taskItem {
+    background: #2c2c2c;
+    border-color: #444;
+}
+
+.dark small {
+    color: #cfcfcf;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+    background: #3a3a3a;
+    color: white;
+    border-color: #666;
+}
+
+.taskHeader {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.priority-Low { color: green; }
+.priority-Medium { color: orange; }
+.priority-High { color: red; }
+
+/* PROGRESS BAR */
+.progressBar {
+    background: #ddd;
+    height: 8px;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.progressFill {
+    height: 100%;
+    border-radius: 5px;
+    background: #28a745;
+}
+
+/* DARK MODE */
+.dark {
+    background: #1f1f1f;
+    color: white;
+}
+
+.dark .card {
+    background: #2d2d2d;
+    color: white;
+}
+
+.dark input, .dark select, .dark textarea {
+    background: #444;
+    color: white;
+    border-color: #666;
+}
